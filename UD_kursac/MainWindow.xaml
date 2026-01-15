@@ -1,0 +1,19 @@
+﻿<Window x:Class="UD_kursac.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="UD_kursac" Height="700" Width="1100">
+    <DockPanel>
+
+        <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Background="#F6F6F6">
+            <Button Content="Главная" Margin="8" Padding="12,6" Click="Home_Click"/>
+            <Button Content="Товары" Margin="8" Padding="12,6" Click="Products_Click"/>
+            <Button Content="Поставщики" Margin="8" Padding="12,6" Click="Suppliers_Click"/>
+
+            <Separator Width="20" Opacity="0"/>
+
+            <Button Content="Админ" Margin="8" Padding="12,6" Click="Admin_Click"/>
+        </StackPanel>
+
+        <Frame x:Name="MainFrame" NavigationUIVisibility="Hidden"/>
+    </DockPanel>
+</Window>

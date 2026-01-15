@@ -1,0 +1,36 @@
+﻿<Page x:Class="UD_kursac.Pages.ProductsPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Products">
+
+    <Grid Margin="10">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="2*" />
+            <ColumnDefinition Width="3*" />
+        </Grid.ColumnDefinitions>
+
+        <!-- LEFT: Products -->
+        <GroupBox Header="Товары" Margin="0,0,10,0">
+            <DockPanel>
+                <TextBox x:Name="SearchBox" DockPanel.Dock="Top" Margin="8"
+                         Height="28" VerticalContentAlignment="Center"
+                         TextChanged="SearchBox_TextChanged"/>
+
+                <DataGrid x:Name="ProductsGrid"
+                          AutoGenerateColumns="True"
+                          IsReadOnly="True"
+                          SelectionMode="Single"
+                          SelectionChanged="ProductsGrid_SelectionChanged"
+                          Margin="8"/>
+            </DockPanel>
+        </GroupBox>
+
+        <!-- RIGHT: Suppliers for selected product -->
+        <GroupBox Grid.Column="1" Header="Поставщики выбранного товара">
+            <DataGrid x:Name="ProductSuppliersGrid"
+                      AutoGenerateColumns="True"
+                      IsReadOnly="True"
+                      Margin="8"/>
+        </GroupBox>
+    </Grid>
+</Page>
